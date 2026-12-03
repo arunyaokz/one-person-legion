@@ -35,7 +35,7 @@
 - [第 15 章　交付不是终点，日常巡检才是长期服务](chapters/15.md)（已修订）
 
 ### 附录
-- [附录 A　模板索引](chapters/A.md)
+- [附录 A　模板索引](chapters/A.md)（已修订）
 - [附录 B　FAQ](chapters/B.md)
 - [附录 C　致谢与来源](chapters/C.md)
 
